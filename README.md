@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # panacea_vision
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# com.panacea.vision
+An AI powered medical app
+>>>>>>> ff10abb99c854114edeb8f4d7f5a165e0d6f14d5
